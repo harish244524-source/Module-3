@@ -29,9 +29,10 @@ print("Modified string:", remove(text))
 ```
 
 ## Output
+```text
 Enter a string: Python
 Enter the index to remove: 2
 Modified string: Pyhon
-
+```
 ## Result
 The Python program using a user-defined function remove(s) to accept a string and remove the character at the specified nth index has been executed successfully.
